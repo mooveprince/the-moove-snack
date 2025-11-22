@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Spring on The Moove Snack</title>
+    <link>http://localhost:1313/spring/</link>
+    <description>Recent content in Spring on The Moove Snack</description>
+    <generator>Hugo -- 0.152.2</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 22 Nov 2025 10:22:11 -0500</lastBuildDate>
+    <atom:link href="http://localhost:1313/spring/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Spring 4</title>
+      <link>http://localhost:1313/spring/spring-4/</link>
+      <pubDate>Sat, 22 Nov 2025 10:22:11 -0500</pubDate>
+      <guid>http://localhost:1313/spring/spring-4/</guid>
+      <description>&lt;p&gt;Intro to Spring 4&lt;/p&gt;
+&lt;h2 id=&#34;heading-1&#34;&gt;Heading 1&lt;/h2&gt;
+&lt;p&gt;Spring 4 features&lt;/p&gt;
+&lt;h2 id=&#34;show-me-the-code&#34;&gt;Show me the code&lt;/h2&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;class&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;Hello&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    String &lt;span style=&#34;color:#a6e22e&#34;&gt;hello&lt;/span&gt;() {
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Hello&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    }
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;h2 id=&#34;summary&#34;&gt;Summary&lt;/h2&gt;
+&lt;p&gt;A simple Spring 4 class&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hello World From Spring</title>
+      <link>http://localhost:1313/spring/hello-world/</link>
+      <pubDate>Thu, 20 Nov 2025 20:51:18 -0500</pubDate>
+      <guid>http://localhost:1313/spring/hello-world/</guid>
+      <description>&lt;p&gt;Content for Hello World Spring&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

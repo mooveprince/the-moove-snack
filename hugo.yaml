@@ -1,0 +1,17 @@
+baseURL: https://example.org/
+languageCode: en-us
+title: The Moove Snack
+
+theme: ["PaperMod"]
+
+menu:
+  main:
+    - name: Spring
+      url: /spring/
+      weight: 1
+    - name: Java
+      url: /java/
+      weight: 2
+    - name: About Me
+      url: /about/
+      weight: 3

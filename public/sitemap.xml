@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>http://localhost:1313/spring/</loc>
+    <lastmod>2025-11-22T10:22:11-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/spring/spring-4/</loc>
+    <lastmod>2025-11-22T10:22:11-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2025-11-22T10:22:11-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/java/</loc>
+    <lastmod>2025-11-21T20:51:18-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/java/java-25/</loc>
+    <lastmod>2025-11-21T20:51:18-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/java/hello-world-from-java/</loc>
+    <lastmod>2025-11-20T20:51:18-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/spring/hello-world/</loc>
+    <lastmod>2025-11-20T20:51:18-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+  </url>
+</urlset>
